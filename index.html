@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Igreja CEFEA · Imirim</title>
+<meta name="description" content="Igreja CEFEA, Comunidade Evangélica Fé, Esperança e Amor. Av. Imirim, 2461, Zona Norte de São Paulo. Cultos aos domingos, terças, quartas e sextas. Assista ao vivo.">
+<meta property="og:title" content="Igreja CEFEA · Fé, Esperança e Amor">
+<meta property="og:description" content="Cultos ao vivo, agenda e endereço da Igreja CEFEA no Imirim, São Paulo.">
+<meta name="theme-color" content="#08215c">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='20 40 430 300'%3E%3Cpath d='M188,226 C118,196 90,128 128,90 C160,58 208,66 230,100 C252,66 300,58 332,90 C370,128 346,196 284,252' fill='none' stroke='%231b2a4e' stroke-width='26' stroke-linecap='round'/%3E%3Cpath d='M234,248 C202,224 204,186 238,134 C236,166 266,180 259,213 C256,231 247,243 234,248 Z' fill='%23d4b062'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: acolhedora e solene, de igreja de bairro com presença forte; nada de excesso.
+IDEA: um boletim/estandarte da igreja — coração, chama e Bíblia aberta da logo guiando as seções.
+PICTURE: o coração-chama-Bíblia da logo em grande escala no topo, com brilho dourado; o player do YouTube como peça central.
+COLOUR and TYPE: azul-marinho da logo dominante, papel claro de apoio, dourado como acento. Fraunces nos títulos, Manrope no texto.
+LAYOUT: faixas de largura total; topo azul com chamada e próximo culto; player ao vivo; agenda como lista com horários grandes; pastores; visite-nos; rodapé.
+*/
+:root{
+  --grao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  color-scheme:light;
+  --azul:#0f3a91;--azul2:#08215c;--azul3:#1f5fc7;--creme:#f6efcf;
+  --ouro:#d4b062;--ouro2:#b8913c;
+  --papel:#f7f4ee;--branco:#fff;--tinta:#1a1f2c;--sutil:#5d6475;--linha:#e6e0d4;
+  --raio:18px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}
+.faixa{padding:clamp(56px,8vw,104px) max(5vw,18px)}
+.miolo{max-width:1180px;margin:0 auto}
+.rotulo{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--ouro2)}
+.rotulo::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.btn-ouro{background:var(--ouro);color:var(--azul2)}
+.btn-ouro:hover{background:#e0bf74}
+.btn-linha{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-linha:hover{background:rgba(255,255,255,.08)}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-azul:hover{background:var(--azul3)}
+.btn-claro{border-color:var(--linha);background:#fff;color:var(--azul)}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(8,33,92,.94);border-bottom:1px solid rgba(255,255,255,.08);backdrop-filter:blur(10px);color:#fff}
+.topo .miolo{display:flex;align-items:center;gap:18px;height:68px;padding:0 max(5vw,18px);max-width:none}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marca svg{width:46px;height:32px}
+.marca b{font-family:Fraunces,serif;font-size:21px;letter-spacing:.06em}
+.marca small{display:block;font-size:11px;opacity:.7;letter-spacing:.02em;margin-top:-2px}
+.menu{display:flex;gap:4px}
+.menu a{text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:99px;opacity:.85}
+.menu a:hover{opacity:1;background:rgba(255,255,255,.08)}
+.topo .btn{min-height:40px;padding:0 16px;font-size:14px}
+.ponto-vivo{width:9px;height:9px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 0 0 rgba(255,59,59,.6);animation:pulsa 1.6s infinite}
+@keyframes pulsa{70%{box-shadow:0 0 0 10px rgba(255,59,59,0)}100%{box-shadow:0 0 0 0 rgba(255,59,59,0)}}
+.abrir-menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer}
+
+/* hero */
+.hero{background:var(--grao),radial-gradient(900px 600px at 80% 30%,#2d6fe0 0%,transparent 62%),linear-gradient(180deg,var(--azul2),var(--azul));color:#fff;position:relative;overflow:hidden;padding-top:clamp(48px,7vw,90px);padding-bottom:clamp(56px,7vw,96px)}
+.hero .miolo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,76px);letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--ouro)}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);opacity:.85;max-width:540px;margin:22px 0 30px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.hero .pastores{margin-top:34px;display:flex;align-items:center;gap:12px;font-size:14px;opacity:.85}
+.hero .pastores span.sel{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ouro);display:grid;place-items:center;font-family:Fraunces,serif;color:var(--ouro);font-weight:600}
+.emblema{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;margin-left:auto}
+.emblema .halo{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,rgba(212,176,98,.35),rgba(212,176,98,0) 62%);animation:respira 6s ease-in-out infinite}
+.emblema svg.grande{position:absolute;inset:0;width:100%;height:100%}
+@keyframes respira{50%{transform:scale(1.06);opacity:.8}}
+.cartao-culto{position:absolute;left:-4%;bottom:4%;background:#fff;color:var(--tinta);border-radius:16px;padding:16px 18px;box-shadow:0 20px 50px rgba(0,0,0,.28);min-width:250px;max-width:300px}
+.cartao-culto .etq{font-size:12px;font-weight:700;color:var(--sutil)}
+.cartao-culto strong{display:block;font-family:Fraunces,serif;font-size:20px;line-height:1.2;margin:4px 0 2px;color:var(--azul)}
+.cartao-culto .quando{font-size:14px;color:var(--sutil)}
+.cartao-culto .cont{display:flex;gap:6px;margin-top:10px}
+.cartao-culto .cont div{background:var(--papel);border-radius:8px;padding:4px 8px;text-align:center;min-width:48px}
+.cartao-culto .cont b{display:block;font-size:18px;color:var(--azul);font-variant-numeric:tabular-nums}
+.cartao-culto .cont small{font-size:10px;color:var(--sutil)}
+.cartao-culto.vivo{border:2px solid #ff3b3b}
+.cartao-culto.vivo .etq{color:#d62828;display:flex;align-items:center;gap:7px}
+
+/* AVIVA — destaque da semana */
+.aviva{background:var(--grao),radial-gradient(900px 700px at 85% 20%,#3a7bea 0%,transparent 55%),radial-gradient(700px 500px at 0% 100%,#1f5fc7 0%,transparent 60%),linear-gradient(180deg,#08215c,#0f3a91);color:var(--creme);overflow:hidden;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(48px,6vw,88px)}
+.aviva .miolo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.aviva .selo-evento{display:inline-flex;align-items:center;gap:10px;background:rgba(246,239,207,.12);border:1px solid rgba(246,239,207,.35);padding:7px 14px;border-radius:99px;font-weight:700;font-size:14px}
+.aviva h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(64px,11vw,150px);line-height:.92;letter-spacing:.01em;margin:18px 0 6px;color:var(--creme);text-shadow:0 6px 30px rgba(0,0,0,.25)}
+.aviva .datas{font-family:Anton,Impact,sans-serif;font-size:clamp(26px,3.4vw,40px);letter-spacing:.02em}
+.aviva p.lead{font-size:clamp(17px,1.5vw,19px);opacity:.88;max-width:520px;margin:14px 0 24px}
+.horarios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:620px;margin-bottom:26px}
+.horarios div{background:var(--creme);color:var(--azul2);border-radius:16px;padding:14px 16px;text-align:center}
+.horarios small{display:block;font-weight:800;font-size:13px;color:var(--azul)}
+.horarios b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.1;margin-top:4px}
+.horarios div.hoje{outline:3px solid #fff;box-shadow:0 0 0 6px rgba(246,239,207,.25)}
+.aviva .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.aviva .btn-ouro{background:var(--creme);color:var(--azul2)}
+.aviva .btn-ouro:hover{background:#fff}
+.hoje-aviva{margin-top:18px;font-weight:700;display:flex;align-items:center;gap:10px}
+.cartaz{position:relative;justify-self:center;width:min(100%,420px)}
+.cartaz img{width:100%;height:auto;border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(2deg);transition:transform .4s}
+.cartaz:hover img{transform:rotate(0) scale(1.01)}
+.cartaz::before{content:"";position:absolute;inset:6% -6% -4% 6%;border-radius:22px;border:2px solid rgba(246,239,207,.35);transform:rotate(-3deg)}
+.preletores{margin-top:30px}
+.preletores small{display:block;font-weight:700;opacity:.75;margin-bottom:10px;font-size:13px}
+.preletores ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.preletores li{background:rgba(8,33,92,.55);border:1px solid rgba(246,239,207,.25);border-radius:99px;padding:6px 13px;font-size:14px;font-weight:600}
+.semana-aviva{background:linear-gradient(135deg,var(--azul2),var(--azul3));color:var(--creme);border-radius:var(--raio);padding:22px 24px;margin-bottom:26px}
+.semana-aviva h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em}
+.semana-aviva ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.semana-aviva li{background:rgba(246,239,207,.1);border-radius:12px;padding:10px 12px}
+.semana-aviva li b{display:block;font-size:13px;opacity:.8}
+.semana-aviva li span{font-family:Fraunces,serif;font-size:20px;font-weight:600}
+.semana-aviva li.hoje{background:var(--creme);color:var(--azul2)}
+.normal-rotulo{font-weight:800;font-size:13px;color:var(--sutil);margin:0 0 6px 4px}
+
+/* fundo azul do cartaz nas seções */
+body{background:#08215c}
+.tv{background:var(--grao),radial-gradient(900px 500px at 90% 0%,#1f5fc7 0%,transparent 60%),linear-gradient(180deg,#0f3a91,#08215c)!important;color:var(--creme)}
+.tv h2{color:var(--creme)}
+.tv .cab p,.tv .nota{color:rgba(246,239,207,.75)}
+.tv .rotulo,.visite .rotulo{color:var(--ouro)}
+.tv .btn-azul{background:var(--creme);color:var(--azul2)}
+.tv .item{border-color:rgba(255,255,255,.12)}
+.visite{background:var(--grao),radial-gradient(800px 500px at 0% 100%,#1f5fc7 0%,transparent 60%),linear-gradient(180deg,#0f3a91,#08215c)}
+.visite .bloco:not(.destaque) .rotulo{color:var(--ouro2)}
+.bloco.destaque{border:1px solid rgba(246,239,207,.2)!important}
+
+/* aplicativo em breve */
+.app{background:var(--grao),radial-gradient(700px 420px at 85% 50%,#2d6fe0 0%,transparent 60%),linear-gradient(180deg,#0f3a91,#08215c);color:var(--creme)}
+.app .miolo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,64px);align-items:center}
+.app h2{color:var(--creme);font-size:clamp(36px,5vw,60px);margin:14px 0 0}
+.app p{font-size:18px;opacity:.85;max-width:520px;margin:16px 0 26px}
+.selo-breve{display:inline-block;background:var(--ouro);color:var(--azul2);font-weight:800;font-size:13px;padding:6px 14px;border-radius:99px}
+.lojas{display:flex;gap:12px;flex-wrap:wrap}
+.loja{display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(246,239,207,.4);border-radius:12px;padding:8px 16px;font-weight:700;opacity:.85}
+.loja span{display:flex;flex-direction:column;line-height:1.15}
+.loja small{font-weight:500;font-size:11px;opacity:.8}
+.celular{justify-self:center;width:220px;aspect-ratio:9/18.5;border-radius:36px;background:#061a4a;padding:10px;box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 0 0 2px rgba(246,239,207,.25);transform:rotate(-4deg)}
+.celular .tela{height:100%;border-radius:28px;background:radial-gradient(circle at 50% 35%,#2d6fe0,#0b2a70 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center}
+.celular .tela b{font-family:Fraunces,serif;font-size:24px;letter-spacing:.08em}
+.celular .tela small{font-size:11px;opacity:.75}
+.carregando{width:90px;height:4px;border-radius:4px;background:rgba(246,239,207,.2);margin-top:22px;overflow:hidden}
+.carregando i{display:block;width:40%;height:100%;background:var(--ouro);border-radius:4px;animation:carrega 1.8s ease-in-out infinite}
+@keyframes carrega{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+
+/* evento */
+.evento{background:var(--ouro);color:var(--azul2)}
+.evento .miolo{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px max(5vw,18px);max-width:none}
+.evento b{font-family:Fraunces,serif;font-size:clamp(22px,2.6vw,30px)}
+.evento p{margin:2px 0 0;font-weight:600}
+
+/* youtube */
+.tv{background:var(--papel)}
+.tv .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.tv .cab p{margin:10px 0 0;color:var(--sutil);max-width:560px}
+.palco{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:start}
+.player{position:relative;aspect-ratio:16/9;border-radius:var(--raio);overflow:hidden;background:var(--azul2);box-shadow:0 24px 60px rgba(19,30,56,.25)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.capa{position:absolute;inset:0;background-color:#1b2a4e;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(16px,3vw,28px);color:#fff;background-size:cover;background-position:center;border:0;width:100%;text-align:left;cursor:pointer;font:inherit}
+.capa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,30,56,.1) 30%,rgba(19,30,56,.92))}
+.capa>*{position:relative}
+.capa .play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:var(--ouro);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s}
+.capa:hover .play{transform:translate(-50%,-50%) scale(1.07)}
+.capa .selo{align-self:flex-start;font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.16);margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.capa .selo.vivo{background:#d62828}
+.capa h3{font-size:clamp(20px,2.4vw,30px)}
+.capa small{opacity:.8;margin-top:6px}
+.lista{display:flex;flex-direction:column;gap:12px}
+.item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:8px;transition:border-color .15s,transform .15s}
+.item:hover{border-color:var(--ouro);transform:translateX(2px)}
+.item .mini{aspect-ratio:16/9;border-radius:9px;background:linear-gradient(135deg,var(--azul),var(--azul3));background-size:cover;background-position:center;position:relative}
+.item .mini::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(212,176,98,.5) 0 10%,transparent 11%)}
+.item b{display:block;font-size:14px;line-height:1.3;color:var(--azul);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item small{color:var(--sutil);font-size:12.5px}
+.tv .rodape{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.nota{font-size:13px;color:var(--sutil);margin-top:12px}
+
+/* agenda */
+.agenda{background:#fff}
+.agenda .miolo{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.agenda .intro p{color:var(--sutil);margin:14px 0 24px}
+.dias{list-style:none;margin:0;padding:0}
+.dias li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--linha)}
+.dias li:first-child{border-top:1px solid var(--linha)}
+.dias .dia{font-weight:800;font-size:13px;color:var(--ouro2)}
+.dias .hora{font-family:Fraunces,serif;font-size:34px;color:var(--azul);white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1}
+.dias .nome b{display:block;font-size:17px}
+.dias .nome small{color:var(--sutil)}
+.dias li.proximo{background:linear-gradient(90deg,rgba(212,176,98,.14),transparent);border-radius:12px}
+.dias li.proximo .dia::after{content:" · próximo";color:var(--azul)}
+
+/* sobre */
+.sobre{background:var(--grao),radial-gradient(800px 500px at 10% 0%,#1f5fc7 0%,transparent 60%),var(--azul2);color:#fff;position:relative;overflow:hidden}
+.sobre .miolo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sobre .titulo{grid-column:1/-1;max-width:760px;margin-bottom:18px}
+.sobre .titulo p{opacity:.8;font-size:18px;margin:16px 0 0}
+.pilar{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--raio);padding:28px}
+.pilar svg{width:44px;height:44px;margin-bottom:18px}
+.pilar h3{font-size:26px;color:var(--ouro)}
+.pilar p{opacity:.82;margin:10px 0 0}
+.lideranca{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,48px);margin-top:18px;padding:clamp(14px,2vw,20px);border-radius:var(--raio);background:linear-gradient(90deg,rgba(212,176,98,.18),rgba(212,176,98,.04));border:1px solid rgba(212,176,98,.35)}
+.lideranca .sels{display:flex}
+.lideranca .sels span{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--azul2);border:2px solid var(--ouro);font-family:Fraunces,serif;font-size:20px;color:var(--ouro)}
+.lideranca .sels span+span{margin-left:-14px}
+.lideranca figure{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:3/2}
+.lideranca figure img{width:100%;height:100%;object-fit:cover}
+.lideranca .texto{padding:8px 12px 8px 0}
+.lideranca small{opacity:.75;font-weight:700;color:var(--ouro)}
+.lideranca b{font-family:Fraunces,serif;font-size:clamp(28px,3.2vw,40px);line-height:1.1;display:block;margin:8px 0 14px}
+.lideranca p{opacity:.85;margin:0 0 14px}
+.lideranca .legenda{font-size:13px;opacity:.6}
+.avs{display:flex}
+.avs .av{width:40px;height:40px;border-radius:50%;border:2px solid var(--ouro);object-fit:cover}
+.avs .av+.av{margin-left:-12px}
+
+/* membros + visite */
+.visite .miolo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.bloco{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(24px,3vw,36px)}
+.bloco p{color:var(--sutil)}
+.mapa{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#e9e4d8;margin:18px 0}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%}
+.endereco{font-size:18px;font-weight:700;color:var(--azul)}
+.bloco .acoes{display:flex;gap:10px;flex-wrap:wrap}
+.bloco.destaque{background:var(--grao),linear-gradient(160deg,var(--azul3),var(--azul2));color:#fff;border:0;display:flex;flex-direction:column;justify-content:space-between}
+.bloco.destaque p{color:rgba(255,255,255,.78)}
+.bloco.destaque ul{padding:0;margin:18px 0 26px;list-style:none;display:grid;gap:10px}
+.bloco.destaque li{display:flex;gap:10px;align-items:flex-start}
+.bloco.destaque li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--ouro);margin-top:9px}
+
+/* rodapé */
+.rodape-site{background:var(--grao),#061a4a;color:rgba(255,255,255,.8);padding:48px max(5vw,18px) 28px}
+.rodape-site .miolo{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.rodape-site b{color:#fff}
+.rodape-site h4{margin:0 0 12px;color:var(--ouro);font-size:14px}
+.rodape-site a{display:block;text-decoration:none;padding:4px 0}
+.rodape-site a:hover{color:#fff}
+.rodape-site .base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;font-size:13px;opacity:.6;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.revelar{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.revelar.visivel{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.revelar{opacity:1;transform:none}}
+
+@media (max-width:980px){
+  .app .miolo{grid-template-columns:1fr}
+  .celular{width:180px}
+  .lideranca{grid-template-columns:1fr}
+  .lideranca .texto{padding:4px 8px 10px}
+  .aviva .miolo{grid-template-columns:1fr}
+  .cartaz{width:min(100%,400px)}
+  .menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--azul2);padding:12px max(5vw,18px) 18px}
+  .menu.aberto{display:flex}
+  .menu a{padding:12px}
+  .abrir-menu{display:grid;place-items:center}
+  .hero .miolo,.palco,.agenda .miolo,.visite .miolo{grid-template-columns:1fr}
+  .emblema{max-width:420px;margin:0 auto}
+  .sobre .miolo{grid-template-columns:1fr}
+  .rodape-site .miolo{grid-template-columns:1fr 1fr}
+  .rodape-site .miolo>div:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  .horarios{grid-template-columns:1fr 1fr}
+  .horarios div:last-child{grid-column:1/-1}
+  .topo .btn span.txt{display:none}
+  .emblema{aspect-ratio:auto;max-width:none}
+  .emblema svg.grande{position:relative;display:block;height:250px;margin:0 auto}
+  .emblema .halo{inset:0 10% auto;height:250px}
+  .cartao-culto{position:relative;left:auto;bottom:auto;min-width:0;max-width:none;width:100%;margin-top:-6px}
+  .dias li{grid-template-columns:1fr auto;gap:4px 14px}
+  .dias .dia{grid-column:1/-1}
+  .dias .hora{font-size:28px;grid-row:2;grid-column:2}
+  .item{grid-template-columns:110px minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="20 40 430 300">
+      <path d="M188,226 C118,196 90,128 128,90 C160,58 208,66 230,100 C252,66 300,58 332,90 C370,128 346,196 284,252" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+      <path d="M234,248 C202,224 204,186 238,134 C236,166 266,180 259,213 C256,231 247,243 234,248 Z" fill="#d4b062"/>
+      <path d="M219,214 C223,196 235,181 249,170" fill="none" stroke="var(--corte,#0b2a70)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M227,238 C233,219 246,206 257,197" fill="none" stroke="var(--corte,#0b2a70)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M58,302 C110,288 160,262 205,254 C218,252 226,258 232,264 C238,258 246,252 259,254 C304,262 354,288 406,302 C350,300 300,288 260,280 C248,278 240,282 232,290 C224,282 216,278 204,280 C164,288 114,300 58,302 Z" fill="currentColor"/>
+      <path d="M32,318 C100,308 160,296 200,296 C212,297 222,304 232,314 C242,304 252,297 264,296 C304,296 364,308 432,318 C364,316 304,312 266,312 C254,313 244,320 232,332 C220,320 210,313 198,312 C160,312 100,316 32,318 Z" fill="#d4b062"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="topo">
+  <div class="miolo">
+    <a class="marca" href="#inicio" aria-label="Igreja CEFEA, início">
+      <svg style="color:#fff"><use href="#logo"/></svg>
+      <span><b>CEFEA</b><small>Fé · Esperança · Amor</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#aviva" id="navAviva">AVIVA</a>
+      <a href="#ao-vivo">Ao vivo</a>
+      <a href="#cultos">Cultos</a>
+      <a href="#sobre">Quem somos</a>
+      <a href="#visite">Como chegar</a>
+      <a href="#membros">Membros</a>
+    </nav>
+    <a class="btn btn-ouro" href="#ao-vivo" id="btnTopo" aria-label="Assistir"><span class="ponto-vivo" id="pontoTopo" hidden></span><svg id="iconeTopo" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span class="txt" id="txtTopo">Assistir</span></a>
+    <button class="abrir-menu" id="abrirMenu" aria-label="Abrir menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="aviva faixa" id="aviva" hidden>
+  <div class="miolo">
+    <div class="revelar">
+      <span class="selo-evento"><span class="ponto-vivo"></span> Semana de avivamento na CEFEA</span>
+      <h1>AVIVA<br>CEFEA</h1>
+      <div class="datas">30 NOV. A 6 DEZ.</div>
+      <p class="lead">Uma semana inteira de mover de Deus, renovação espiritual e Palavra. Traga a família e os amigos: tem culto todas as noites na Av. Imirim, 2461.</p>
+      <div class="horarios" id="horariosAviva">
+        <div data-dias="1,2,3,4,5"><small>Segunda a sexta</small><b>20h</b></div>
+        <div data-dias="6"><small>Sábado</small><b>19h</b></div>
+        <div data-dias="0"><small>Domingo</small><b>08h15 e 18h30</b></div>
+      </div>
+      <div class="acoes">
+        <a class="btn btn-ouro" href="#visite">Como chegar</a>
+        <a class="btn btn-linha" href="#ao-vivo">Assistir ao vivo</a>
+      </div>
+      <div class="hoje-aviva" id="hojeAviva"></div>
+      <div class="pastores" style="margin-top:22px;display:flex;align-items:center;gap:12px;font-size:14px;opacity:.9">
+        <span class="avs"><img class="av" src="img/pr-jose-carlos.jpg" alt="Pr. José Carlos" width="40" height="40"><img class="av" src="img/pra-lena.jpg" alt="Pra. Lena Aguiar" width="40" height="40"></span>
+        <span>Com os pastores <b>José Carlos</b> e <b>Lena Aguiar</b></span>
+      </div>
+      <div class="preletores">
+        <small>Ministrando nesta semana</small>
+        <ul>
+          <li>Pr. Rogério Araújo</li><li>Pr. Davi Lessa</li><li>Pr. Denis Roberth</li><li>Pr. Robson Camisotti</li>
+          <li>Pra. Marta Kobb</li><li>Pra. Mara Sousa</li><li>Miss. Elaine</li><li>Ev. Adriel Felício</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="cartaz revelar" style="margin:0">
+      <img src="img/aviva-cefea.jpg" alt="Cartaz do AVIVA CEFEA, de 30 de novembro a 6 de dezembro, com os preletores da semana" width="1030" height="1350">
+    </figure>
+  </div>
+</section>
+
+<section class="hero faixa" id="heroNormal">
+  <div class="miolo">
+    <div class="revelar">
+      <span class="rotulo">Comunidade Evangélica Fé, Esperança e Amor</span>
+      <h1 style="margin-top:18px">Uma família para <em>caminhar com Deus</em> no Imirim</h1>
+      <p class="lead">Venha cultuar com a gente na Zona Norte de São Paulo, ou assista ao vivo de onde estiver. Aqui tem lugar para você e para a sua família.</p>
+      <div class="acoes">
+        <a class="btn btn-ouro" href="#ao-vivo" id="ctaHero">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <span id="ctaHeroTxt">Assistir ao último culto</span>
+        </a>
+        <a class="btn btn-linha" href="#cultos">Horários dos cultos</a>
+      </div>
+      <div class="pastores">
+        <span class="avs"><img class="av" src="img/pr-jose-carlos.jpg" alt="Pr. José Carlos" width="40" height="40"><img class="av" src="img/pra-lena.jpg" alt="Pra. Lena Aguiar" width="40" height="40"></span>
+        <span>Pastores <b>José Carlos</b> e <b>Lena Aguiar</b></span>
+      </div>
+    </div>
+    <div class="emblema revelar" aria-hidden="false">
+      <div class="halo"></div>
+      <svg class="grande" viewBox="0 0 500 500" role="img" aria-label="Logo da Igreja CEFEA: coração, chama e Bíblia aberta">
+        <g style="color:#fff;--corte:#123a8c" transform="translate(30 40) scale(1)"><use href="#logo" width="440" height="310" x="0" y="40"/></g>
+      </svg>
+      <div class="cartao-culto" id="cartaoCulto" aria-live="polite">
+        <div class="etq" id="ccEtq">Próximo culto</div>
+        <strong id="ccNome">...</strong>
+        <div class="quando" id="ccQuando"></div>
+        <div class="cont" id="ccCont"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="tv faixa" id="ao-vivo">
+  <div class="miolo">
+    <div class="cab revelar">
+      <div>
+        <span class="rotulo">Portal CEFEA no YouTube</span>
+        <h2 style="margin-top:12px" id="tvTitulo">Assista aos cultos</h2>
+        <p id="tvSub">Quando tiver culto ao vivo, ele aparece aqui sozinho. Fora do horário, fica o último culto transmitido.</p>
+      </div>
+      <a class="btn btn-claro" href="https://www.youtube.com/@portalcefea2077?sub_confirmation=1" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#e62117" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#fff" d="M9.8 15.1 15.5 12 9.8 8.9z"/></svg>
+        Se inscreva no canal
+      </a>
+    </div>
+    <div class="palco">
+      <div class="player revelar" id="player"></div>
+      <div>
+        <div class="lista" id="lista"></div>
+      </div>
+    </div>
+    <div class="rodape">
+      <a class="btn btn-azul" href="https://www.youtube.com/@portalcefea2077/streams" target="_blank" rel="noopener">Ver todas as transmissões</a>
+    </div>
+    <p class="nota" id="notaAtualizacao"></p>
+  </div>
+</section>
+
+<section class="agenda faixa" id="cultos">
+  <div class="miolo">
+    <div class="intro revelar">
+      <span class="rotulo">Programação semanal</span>
+      <h2 style="margin-top:12px">Nossos cultos</h2>
+      <p>Todos os cultos acontecem na Av. Imirim, 2461 e são transmitidos ao vivo no Portal CEFEA. Chegue um pouquinho antes que a gente vai te receber na porta.</p>
+      <a class="btn btn-azul" href="#visite">Como chegar</a>
+    </div>
+    <div class="revelar">
+      <div class="semana-aviva" id="semanaAviva" hidden>
+        <h3>PROGRAMAÇÃO DO AVIVA CEFEA</h3>
+        <ol id="listaAviva"></ol>
+      </div>
+      <p class="normal-rotulo" id="rotuloNormal" hidden>Programação normal (a partir de 7 de dezembro)</p>
+      <ul class="dias" id="dias"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sobre faixa" id="sobre">
+  <div class="miolo">
+    <div class="titulo revelar">
+      <span class="rotulo" style="color:var(--ouro)">Quem somos</span>
+      <h2 style="margin-top:12px">Uma igreja de família no Imirim</h2>
+      <p>A CEFEA (Comunidade Evangélica Fé, Esperança e Amor) fica no Imirim, na Zona Norte de São Paulo. Quem chega é recebido como parte da família e aprende a Palavra junto com a igreja.</p>
+    </div>
+    <article class="pilar revelar">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#d4b062" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34c7-2 13-2 18 2 5-4 11-4 18-2V12c-7-2-13-2-18 2-5-4-11-4-18-2z"/><path d="M24 14v22"/></svg>
+      <h3>Fé</h3>
+      <p>A semana tem culto de oração na quarta e culto de cura e libertação na sexta, sempre com a Bíblia no centro.</p>
+    </article>
+    <article class="pilar revelar">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#d4b062" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 42c-9-6-12-12-8-20 2 5 6 6 6 6-2-8 2-16 8-20 0 6 4 10 6 14 3 8-3 15-12 20z"/></svg>
+      <h3>Esperança</h3>
+      <p>Muita gente recomeçou a vida aqui. A Tarde da Bênção, na terça, e os cultos de domingo estão abertos a quem quiser chegar.</p>
+    </article>
+    <article class="pilar revelar">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#d4b062" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 22-17 22z"/></svg>
+      <h3>Amor</h3>
+      <p>Ninguém aqui caminha sozinho. Na alegria ou na dor, somos uma só família.</p>
+    </article>
+    <div class="lideranca revelar">
+      <figure>
+        <img src="img/pastores.jpg" alt="Pra. Lena Aguiar e Pr. José Carlos, pastores da Igreja CEFEA" width="1200" height="800" loading="lazy">
+      </figure>
+      <div class="texto">
+        <small>Pastores presidentes</small>
+        <b>Pr. José Carlos e<br>Pra. Lena Aguiar</b>
+        <p>Eles conduzem a CEFEA e acompanham de perto as famílias da igreja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visite faixa" id="visite">
+  <div class="miolo">
+    <div class="bloco revelar">
+      <span class="rotulo">Venha nos visitar</span>
+      <h2 style="margin-top:12px">Te esperamos no Imirim</h2>
+      <div class="mapa" aria-hidden="true">
+        <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+          <rect width="640" height="360" fill="#ece6d9"/>
+          <g stroke="#fff" stroke-linecap="round" fill="none">
+            <path d="M-20 250 C140 220 260 230 380 190 S600 120 680 110" stroke-width="26"/>
+            <path d="M120 -20 C150 120 170 240 210 380" stroke-width="14"/>
+            <path d="M420 -20 C430 120 460 260 520 380" stroke-width="12"/>
+            <path d="M-20 90 L680 70" stroke-width="10"/>
+            <path d="M-20 330 L680 300" stroke-width="10"/>
+          </g>
+          <path d="M-20 250 C140 220 260 230 380 190 S600 120 680 110" stroke="#d4b062" stroke-width="4" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <text x="520" y="100" font-family="Manrope" font-size="15" font-weight="700" fill="#8b7a55">Av. Imirim</text>
+          <g transform="translate(330 196)">
+            <circle r="44" fill="#1b2a4e" opacity=".12"/>
+            <ellipse rx="14" ry="5" fill="#1b2a4e" opacity=".25"/>
+            <path d="M0 0 C-8 -14 -24 -26 -24 -44 A24 24 0 0 1 24 -44 C24 -26 8 -14 0 0Z" fill="#1b2a4e"/>
+            <circle cy="-44" r="9" fill="#d4b062"/>
+          </g>
+        </svg>
+      </div>
+      <div class="endereco">Av. Imirim, 2461, Imirim</div>
+      <p style="margin:4px 0 20px">Zona Norte · São Paulo/SP</p>
+      <div class="acoes">
+        <a class="btn btn-azul" href="https://www.google.com/maps/search/?api=1&query=Av.+Imirim,+2461+-+Imirim,+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        <a class="btn btn-claro" href="https://waze.com/ul?q=Av.%20Imirim%2C%202461%20S%C3%A3o%20Paulo&navigate=yes" target="_blank" rel="noopener">Ir com Waze</a>
+      </div>
+    </div>
+    <div class="bloco destaque revelar" id="membros">
+      <div>
+        <span class="rotulo" style="color:var(--ouro)">Para os membros</span>
+        <h2 style="margin-top:12px">Faça parte da família CEFEA</h2>
+        <p>Se você já é membro ou quer ser, preencha sua ficha no cadastro da igreja.</p>
+        <ul>
+          <li>Leva uns 2 minutos, direto pelo celular</li>
+          <li>Seus dados ficam só com a secretaria. Nenhum outro membro vê seu telefone ou endereço</li>
+          <li>Depois a secretaria confere e confirma o seu cadastro</li>
+        </ul>
+      </div>
+      <div class="acoes">
+        <!-- Troque o link abaixo pelo endereço do sistema de membros quando estiver no ar -->
+        <a class="btn btn-ouro" id="linkCadastro" href="#" target="_blank" rel="noopener">Preencher minha ficha</a>
+        <a class="btn btn-linha" href="https://www.instagram.com/igrejacefea/" target="_blank" rel="noopener">@igrejacefea</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="app faixa" id="app">
+  <div class="miolo">
+    <div class="revelar">
+      <span class="selo-breve">Em breve</span>
+      <h2>Aplicativo CEFEA</h2>
+      <p>A sua igreja na palma da mão. Estamos preparando o aplicativo da CEFEA com muito carinho, e logo ele chega pra você.</p>
+      <div class="lojas">
+        <span class="loja"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2.1-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8 2.2-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Em breve na</small>App Store</span></span>
+        <span class="loja"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11 11.4 2.6 2.7-11.6 6.6 9-9.3zm3.9-3.9 3 1.7c.9.5.9 1.4 0 1.9l-3 1.7-2.9-3 2.9-2.3zM5.6 1.5l11.6 6.6-2.6 2.7-9-9.3z"/></svg><span><small>Em breve no</small>Google Play</span></span>
+      </div>
+    </div>
+    <div class="celular revelar" aria-hidden="true">
+      <div class="tela">
+        <svg viewBox="20 40 430 300" style="color:#fff;width:96px"><use href="#logo"/></svg>
+        <b>CEFEA</b>
+        <small>Fé · Esperança · Amor</small>
+        <span class="carregando"><i></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape-site">
+  <div class="miolo">
+    <div>
+      <a class="marca" href="#inicio" style="color:#fff;padding:0;margin-bottom:14px">
+        <svg style="color:#fff;width:52px;height:36px"><use href="#logo"/></svg>
+        <span><b>CEFEA</b><small style="opacity:.7">Comunidade Evangélica Fé, Esperança e Amor</small></span>
+      </a>
+      <p style="margin:0;max-width:380px">Av. Imirim, 2461, Imirim, São Paulo/SP<br>Pr. José Carlos e Pra. Lena Aguiar</p>
+    </div>
+    <div>
+      <h4>Acompanhe</h4>
+      <a href="https://www.youtube.com/@portalcefea2077" target="_blank" rel="noopener">YouTube · Portal CEFEA</a>
+      <a href="https://www.instagram.com/igrejacefea/" target="_blank" rel="noopener">Instagram · @igrejacefea</a>
+      <a href="https://linkr.bio/igrejacefea" target="_blank" rel="noopener">Todos os links</a>
+    </div>
+    <div>
+      <h4>Navegue</h4>
+      <a href="#aviva" id="navAviva">AVIVA</a>
+      <a href="#ao-vivo">Ao vivo</a>
+      <a href="#cultos">Cultos</a>
+      <a href="#sobre">Quem somos</a>
+      <a href="#visite">Como chegar</a>
+      <a href="#app">Aplicativo (em breve)</a>
+    </div>
+    <div class="base"><span>© <span id="ano"></span> Igreja CEFEA · Imirim</span><span>Feito com fé, esperança e amor.</span></div>
+  </div>
+</footer>
+
+<script>
+{
+// ===================== CONFIGURAÇÃO =====================
+const CANAL_ID = 'UChJIBHyT4nEAMNiDdTDIaAQ'           // PORTAL CEFEA (@portalcefea2077)
+const UPLOADS = 'UU' + CANAL_ID.slice(2)               // playlist automática de uploads do canal
+const API = '/api/youtube'                             // função que lê o canal (ver api/youtube.js)
+// Ficha de membro (sistema de membros). ATENÇÃO: hoje aponta para a DEMONSTRAÇÃO.
+// Quando o sistema estiver no ar, troque por ex.: 'https://membros.cefea.com.br/cadastro'
+const LINK_CADASTRO = 'https://claude.ai/artifact/SSNBTNYfzU2MUkoCLfCwYU#cadastro'
+// AVIVA CEFEA — enquanto estiver no período, o topo do site vira o destaque do avivamento
+const EVENTO = {
+  inicio: new Date('2026-11-30T00:00:00-03:00'),
+  fim: new Date('2026-12-07T00:00:00-03:00'),
+  nome: 'AVIVA CEFEA',
+  horarios: { 0: ['08:15', '18:30'], 1: ['20:00'], 2: ['20:00'], 3: ['20:00'], 4: ['20:00'], 5: ['20:00'], 6: ['19:00'] },
+}
+
+// Agenda (conforme as transmissões do Portal CEFEA). dia: 0=domingo … 6=sábado
+const AGENDA = [
+  { dia: 0, hora: '08:15', nome: 'Culto das Primícias', desc: 'O primeiro culto da semana, no domingo de manhã' },
+  { dia: 0, hora: '20:00', nome: 'Culto da Família', desc: 'Culto de domingo à noite com toda a igreja' },
+  { dia: 2, hora: '15:00', nome: 'Tarde da Bênção', desc: 'Oração e Palavra no meio da tarde' },
+  { dia: 3, hora: '20:00', nome: 'Culto de Oração', desc: 'A igreja reunida pra orar e interceder' },
+  { dia: 5, hora: '20:00', nome: 'Cura e Libertação', desc: 'Oração por cura e libertação' },
+]
+const DIAS = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado']
+
+// Últimos cultos conhecidos — usados só se a leitura automática falhar
+const RESERVA = [
+  { id: 'iyZR4rdVbpw', titulo: 'CULTO DA FAMÍLIA - ANIVERSÁRIO DA PASTORA LENA - 20:00 - CEFEA IMIRIM', publicado: '2026-11-29T21:42:14Z' },
+  { id: 'EzYdpDcDntM', titulo: 'CULTO DAS PRIMÍCIAS - ANIVERSÁRIO DA PASTORA LENA - 08:15 - CEFEA IMIRIM', publicado: '2026-11-29T11:23:37Z' },
+  { id: 'pAY3UE_Fz5g', titulo: 'CULTO DE ORAÇÃO 20:00 - CEFEA IMIRIM', publicado: '2026-11-27T23:11:47Z' },
+  { id: 'vjIs9LpjLd4', titulo: 'CULTO DE ORAÇÃO 20:00 - CEFEA IMIRIM', publicado: '2026-11-25T23:08:06Z' },
+  { id: 'LRoEzZkVc1s', titulo: 'TARDE DA BÊNÇÃO 15:00 - CEFEA IMIRIM', publicado: '2026-11-24T18:11:20Z' },
+  { id: 'IJaYT3lMuBo', titulo: 'Culto da Família - 20h00 - CEFEA IMIRIM', publicado: '2026-11-22T21:37:29Z' },
+]
+// =========================================================
+
+const $ = (id) => document.getElementById(id)
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
+const limparTitulo = (t) => t.replace(/\s*[-|]\s*CEFEA IMIRIM\s*$/i, '').replace(/\s*\|\s*$/, '').replace(/\s*[-–—|]\s*/g, ' · ').trim()
+const thumb = (id, q = 'hqdefault') => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q}.jpg`
+const quando = (iso) => {
+  const d = new Date(iso), dias = Math.floor((Date.now() - d) / 864e5)
+  if (dias < 1) return 'hoje'
+  if (dias < 2) return 'ontem'
+  if (dias < 7) return `há ${dias} dias`
+  return d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short' })
+}
+
+$('ano').textContent = new Date().getFullYear()
+if (LINK_CADASTRO) $('linkCadastro').href = LINK_CADASTRO
+else { $('linkCadastro').href = 'https://www.instagram.com/igrejacefea/'; $('linkCadastro').textContent = 'Falar com a igreja' }
+const emEvento = (d = new Date()) => d >= EVENTO.inicio && d < EVENTO.fim
+function desenharEvento() {
+  const ativo = emEvento()
+  $('navAviva').hidden = !ativo
+  $('aviva').hidden = !ativo
+  $('heroNormal').hidden = ativo
+  $('semanaAviva').hidden = !ativo
+  $('rotuloNormal').hidden = !ativo
+  if (!ativo) return
+  const hoje = new Date()
+  document.querySelectorAll('#horariosAviva div').forEach((el) => el.classList.toggle('hoje', el.dataset.dias.split(',').includes(String(hoje.getDay()))))
+  const hs = EVENTO.horarios[hoje.getDay()].map((h) => h.replace(':', 'h'))
+  $('hojeAviva').innerHTML = `<span class="ponto-vivo"></span> Hoje tem AVIVA às ${hs.join(' e ')}`
+  const itens = []
+  for (let d = new Date(EVENTO.inicio); d < EVENTO.fim; d.setDate(d.getDate() + 1)) {
+    const eHoje = d.toDateString() === hoje.toDateString()
+    itens.push(`<li class="${eHoje ? 'hoje' : ''}"><b>${DIAS[d.getDay()]} ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}${eHoje ? ' · hoje' : ''}</b><span>${EVENTO.horarios[d.getDay()].map((h) => h.replace(':', 'h')).join(' e ')}</span></li>`)
+  }
+  $('listaAviva').innerHTML = itens.join('')
+}
+
+// ---------- menu mobile ----------
+const menu = $('menu')
+$('abrirMenu').addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto')
+  $('abrirMenu').setAttribute('aria-expanded', aberto)
+})
+menu.addEventListener('click', (e) => { if (e.target.tagName === 'A') menu.classList.remove('aberto') })
+
+// ---------- agenda / próximo culto ----------
+function ocorrencias(agora) {
+  const lista = []
+  // dias do evento
+  for (let d = new Date(EVENTO.inicio); d < EVENTO.fim; d.setDate(d.getDate() + 1)) {
+    for (const h of EVENTO.horarios[d.getDay()]) {
+      const [hh, mm] = h.split(':').map(Number)
+      const ini = new Date(d); ini.setHours(hh, mm, 0, 0)
+      if (ini.getTime() + 2 * 36e5 >= agora.getTime()) lista.push({ dia: ini.getDay(), hora: h, nome: EVENTO.nome, inicio: ini, evento: true })
+    }
+  }
+  return lista.concat(AGENDA.map((c) => {
+    const [h, m] = c.hora.split(':').map(Number)
+    const d = new Date(agora)
+    d.setHours(h, m, 0, 0)
+    let delta = (c.dia - d.getDay() + 7) % 7
+    d.setDate(d.getDate() + delta)
+    if (d.getTime() + 2 * 36e5 < agora.getTime()) d.setDate(d.getDate() + 7)
+    return { ...c, inicio: d }
+  }).filter((c) => !emEvento(c.inicio))).sort((a, b) => a.inicio - b.inicio)
+}
+function desenharAgenda() {
+  const prox = ocorrencias(new Date())[0]
+  $('dias').innerHTML = AGENDA.map((c) => `
+    <li class="${!prox.evento && c.nome === prox.nome && c.dia === prox.dia ? 'proximo' : ''}">
+      <span class="dia">${DIAS[c.dia]}</span>
+      <span class="nome"><b>${esc(c.nome)}</b><small>${esc(c.desc)}</small></span>
+      <span class="hora">${c.hora.replace(':', 'h')}</span>
+    </li>`).join('')
+}
+let liveAtual = null
+function desenharCartao() {
+  const agora = new Date()
+  const prox = ocorrencias(agora)[0]
+  const cartao = $('cartaoCulto')
+  const acontecendo = prox.inicio <= agora
+  if (liveAtual?.estado === 'ao_vivo' || acontecendo) {
+    cartao.classList.add('vivo')
+    $('ccEtq').innerHTML = '<span class="ponto-vivo"></span> Acontecendo agora'
+    $('ccNome').textContent = liveAtual?.estado === 'ao_vivo' ? limparTitulo(liveAtual.titulo) : prox.nome
+    $('ccQuando').innerHTML = '<a href="#ao-vivo" style="color:var(--azul);font-weight:700">Assista ao vivo →</a>'
+    $('ccCont').innerHTML = ''
+    return
+  }
+  cartao.classList.remove('vivo')
+  $('ccEtq').textContent = 'Próximo culto'
+  $('ccNome').textContent = prox.nome
+  const hoje = prox.inicio.toDateString() === agora.toDateString()
+  $('ccQuando').textContent = `${hoje ? 'Hoje' : DIAS[prox.dia]} às ${prox.hora.replace(':', 'h')} · Av. Imirim, 2461`
+  let s = Math.max(0, Math.floor((prox.inicio - agora) / 1000))
+  const d = Math.floor(s / 86400); s %= 86400
+  const h = Math.floor(s / 3600); s %= 3600
+  const m = Math.floor(s / 60)
+  const bloco = (v, r) => `<div><b>${String(v).padStart(2, '0')}</b><small>${r}</small></div>`
+  $('ccCont').innerHTML = (d ? bloco(d, 'dias') : '') + bloco(h, 'horas') + bloco(m, 'min')
+}
+
+// ---------- YouTube ----------
+function capa(v, modo) {
+  const selo = modo === 'ao_vivo' ? '<span class="selo vivo"><span class="ponto-vivo" style="background:#fff"></span> AO VIVO AGORA</span>'
+    : modo === 'agendada' ? '<span class="selo">EM BREVE · transmissão agendada</span>'
+    : '<span class="selo">ÚLTIMO CULTO</span>'
+  const sub = modo === 'ao_vivo' ? 'Toque para assistir' : modo === 'agendada' && v.inicio
+    ? `Começa ${new Date(v.inicio).toLocaleString('pt-BR', { weekday: 'long', hour: '2-digit', minute: '2-digit' })}`
+    : v.publicado ? `Transmitido ${quando(v.publicado)} · toque para assistir` : 'Toque para assistir'
+  return `<button class="capa" data-id="${esc(v.id)}" style="background-image:url('${thumb(v.id, 'maxresdefault')}'),url('${thumb(v.id)}'),linear-gradient(135deg,#0f3a91,#1f5fc7)">
+      <span class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#08215c"><path d="M8 5v14l11-7z"/></svg></span>
+      ${selo}<h3>${esc(limparTitulo(v.titulo))}</h3><small>${esc(sub)}</small></button>`
+}
+function tocar(id, auto = true) {
+  $('player').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=${auto ? 1 : 0}&rel=0&modestbranding=1" title="Player do Portal CEFEA" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+}
+$('player').addEventListener('click', (e) => {
+  const b = e.target.closest('.capa')
+  if (b) tocar(b.dataset.id)
+})
+
+function desenharTV(dados) {
+  const { live, videos } = dados
+  liveAtual = live
+  const destaque = live || videos[0]
+  if (!destaque) {
+    // último recurso: playlist de uploads, sempre com o vídeo mais recente primeiro
+    $('player').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${UPLOADS}&rel=0" title="Portal CEFEA" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+  } else if (live?.estado === 'ao_vivo') {
+    tocar(live.id, true)
+  } else {
+    $('player').innerHTML = capa(destaque, live ? live.estado : 'ultimo')
+  }
+
+  const aoVivo = live?.estado === 'ao_vivo'
+  $('tvTitulo').textContent = aoVivo ? 'Estamos ao vivo agora' : live ? 'Transmissão agendada' : 'Assista ao último culto'
+  $('pontoTopo').hidden = !aoVivo
+  $('iconeTopo').style.display = aoVivo ? 'none' : ''
+  $('txtTopo').textContent = aoVivo ? 'Ao vivo agora' : 'Assistir'
+  $('ctaHeroTxt').textContent = aoVivo ? 'Assistir à live agora' : 'Assistir ao último culto'
+
+  const outros = videos.filter((v) => v.id !== destaque?.id).slice(0, 5)
+  $('lista').innerHTML = outros.map((v) => `
+    <a class="item" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" data-id="${esc(v.id)}">
+      <span class="mini" style="background-image:url('${thumb(v.id, 'mqdefault')}'),linear-gradient(135deg,#0f3a91,#1f5fc7)"></span>
+      <span><b>${esc(limparTitulo(v.titulo))}</b><small>${v.publicado ? esc(quando(v.publicado)) : ''}</small></span>
+    </a>`).join('')
+  desenharCartao()
+}
+$('lista').addEventListener('click', (e) => {
+  const a = e.target.closest('.item')
+  if (!a) return
+  e.preventDefault()
+  tocar(a.dataset.id)
+  $('player').scrollIntoView({ behavior: 'smooth', block: 'center' })
+})
+
+async function atualizarYouTube() {
+  try {
+    const r = await fetch(API, { cache: 'no-store' })
+    if (!r.ok) throw new Error()
+    const dados = await r.json()
+    if (!dados.videos?.length && !dados.live) throw new Error()
+    // não troca o player se a pessoa já está assistindo, a não ser que uma live tenha começado
+    const assistindo = $('player').querySelector('iframe')
+    if (!assistindo || (dados.live?.estado === 'ao_vivo' && liveAtual?.id !== dados.live.id)) desenharTV(dados)
+    else { liveAtual = dados.live; desenharCartao() }
+    $('notaAtualizacao').textContent = 'Atualizado automaticamente a partir do canal Portal CEFEA.'
+  } catch {
+    if (!$('player').innerHTML) desenharTV({ live: null, videos: RESERVA })
+  }
+}
+
+desenharEvento()
+desenharAgenda()
+desenharTV({ live: null, videos: RESERVA })
+atualizarYouTube()
+setInterval(atualizarYouTube, 120000)
+setInterval(() => { desenharCartao(); desenharAgenda(); desenharEvento() }, 30000)
+
+// ---------- animação de entrada ----------
+const obs = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target) } }), { threshold: .12 })
+document.querySelectorAll('.revelar').forEach((el) => obs.observe(el))
+}
+</script>
+</body>
+</html>
